@@ -17,6 +17,14 @@
   var IOS = '';   // at the iOS release: 'https://apps.apple.com/app/id6828424085'
   var ua = navigator.userAgent || '';
   var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  // visit counter (2026-11-24): this page leaves at once (ads, QR, share pictures, game invites), so count.js never ran here.
+  // One GoatCounter hit first (no cookies, same counter as every page; keepalive = it still arrives after the redirect);
+  // source = ?ref= / utm_source / the referring page, campaign from the query like count.js does.
+  try {
+    fetch('https://seedlamp.goatcounter.com/count?' + new URLSearchParams({ p: location.pathname, t: document.title,
+      r: Q.get('ref') || Q.get('utm_source') || document.referrer, q: location.search, s: screen.width + ',' + screen.height + ',' + (window.devicePixelRatio || 1),
+      rnd: Math.random().toString(36).slice(2) }), { mode: 'no-cors', keepalive: true, credentials: 'omit' });
+  } catch (e) {}
   if (/Android/i.test(ua)) location.replace(PLAY);
   else if (isIOS && IOS) location.replace(IOS);
 </script>
