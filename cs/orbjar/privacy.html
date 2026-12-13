@@ -1,7 +1,7 @@
 ---
 email: orbjar@seedlamp.com
 lang: cs
-updated: "2026-10-30"
+updated: "2026-12-20"
 title: "Zásady ochrany osobních údajů Orbjar · Seedlamp Studio"
 description: "Orbjar je hlavolam pro Android a iOS od Seedlamp Studio."
 ---
@@ -33,7 +33,8 @@ description: "Orbjar je hlavolam pro Android a iOS od Seedlamp Studio."
 
 <h2>Ve zkratce</h2>
 <ul>
-  <li>Hra nemá žádné uživatelské účty ani vlastní servery. Tvůj postup se ukládá v tvém zařízení.</li>
+  <li>Hra nemá žádné uživatelské účty. Tvůj postup se ukládá v tvém zařízení.</li>
+  <li>Online žebříček uchovává na našem serveru tvé jméno v žebříčku, obrázek, zemi a nejlepší skóre, aby je viděli ostatní hráči. Ve svém profilu v žebříčku se můžeš skrýt nebo vše smazat.</li>
   <li>Reklamy zobrazuje Google AdMob, který shromažďuje údaje, aby mohl reklamy zobrazovat a měřit.</li>
   <li>Nákupy zpracovává výhradně Google Play nebo App Store. Žádné platební údaje se k nám nikdy nedostanou.</li>
   <li>Když se přihlásíš do Her Google Play (Android) nebo Game Center (iOS), tvůj postup se může zálohovat do tvého účtu Google nebo na iCloud.</li>
@@ -64,6 +65,22 @@ description: "Orbjar je hlavolam pro Android a iOS od Seedlamp Studio."
 <h2>Sdílení výsledků</h2>
 <p>Když klepneš na Sdílet, hra vytvoří obrázek tvého výsledku přímo v zařízení a předá ho nabídce sdílení v telefonu. Kam ho pošleš dál, je na tobě; k nám se nic neposílá.</p>
 
+<h2>Online žebříček</h2>
+<p>Když hraješ s připojením k internetu, hra posílá tvé výsledky na náš server se žebříčkem, kde je můžeš porovnat s výsledky ostatních hráčů. Server uchovává:</p>
+<ul>
+  <li>náhodné ID hráče a tajný klíč, které hra vytvoří ve tvém zařízení (klíč ukládáme jen jako nevratný otisk);</li>
+  <li>tvé jméno v žebříčku (vymyšlené, nebo které si zvolíš), zvolený obrázek a jeho barvu;</li>
+  <li>tvou zemi podle nastavení oblasti v telefonu (ne podle polohy);</li>
+  <li>tvá nejlepší skóre v každém žebříčku (Volná hra, Denní výzva, hvězdy z Výpravy) s časem, kdy padla, a verzi hry a platformu, na které padla;</li>
+  <li>tvé trofeje a místa v Síni slávy (top 10 každého z posledních 12 týdnů);</li>
+  <li>kdy tvůj hráč vznikl, kdy byl naposledy použit a kdy se naposledy změnilo tvé jméno;</li>
+  <li>nahlášení: když nahlásíš jméno hráče, uchováme, kdo koho nahlásil, a to jméno.</li>
+</ul>
+<p><strong>Hry Google Play a Game Center.</strong> Když se přihlásíš do Her Google Play (Android) nebo Game Center (iOS), hra může tvého hráče v žebříčku propojit s tímto účtem, takže si místo udržíš i na novém telefonu. Pak uchováváme tvé ID hráče z Her Google Play nebo Game Center. Jméno z Her Google Play se zobrazí, jen když si ho zvolíš jako jméno v žebříčku a uložíš.</p>
+<p><strong>Kdo co vidí.</strong> Ostatní hráči vidí tvé jméno v žebříčku, obrázek, vlajku země, skóre, místa a trofeje. Ve svém profilu v žebříčku (✏️ u tvého řádku) můžeš vypnout „Ostatní hráči tě vidí“ a pak svůj řádek vidíš jen ty. Tvé ID hráče, klíč ani propojený účet nevidí nikdo další. Pravidla žebříčku najdeš na stránce <a href="fair-play.html">Férová hra</a>.</p>
+<p><strong>Kde jsou uložené.</strong> Žebříček běží na službách Cloudflare (server a databáze) a Upstash (žebříčky). Obě jsou firmy z USA, které údaje zpracovávají jen pro nás na základě smluv o zpracování; žebříčky jsou uložené ve Frankfurtu v Německu. Předání do USA pokrývá rámec EU-USA pro ochranu osobních údajů (Data Privacy Framework) a standardní smluvní doložky EU. Cloudflare při připojení hry vidí i tvou IP adresu; používáme ji jen k omezení příliš mnoha požadavků a neukládáme ji.</p>
+<p><strong>Smazání tvých údajů.</strong> Ve svém profilu v žebříčku klepni na Smazat moje data v žebříčku. Tvé jméno, obrázek, skóre, trofeje, místa v Síni slávy, nahlášení i propojení s Hrami Google Play nebo Game Center se okamžitě a natrvalo smažou a tvé zařízení přestane posílat výsledky. Později se můžeš do žebříčku znovu připojit jako nový hráč. Můžeš nás o smazání požádat i e-mailem se svým jménem v žebříčku. Když hru 2 roky nespustíš s připojením k internetu, tvé údaje v žebříčku se smažou automaticky. Tvého postupu ve hře v zařízení se to netýká.</p>
+
 <h2>Hry Google Play (nepovinné)</h2>
 <p>Když se přihlásíš do Her Google Play, hra je používá pro žebříčky a k zálohování tvého postupu do účtu Google (Uložené hry). Jméno tvého profilu Her Google Play se může zobrazit v žebříčcích, do kterých se zapojíš. Můžeš se odhlásit, skrýt svůj profil nebo smazat data Her Google Play pro tuto hru v aplikaci Hry Google Play nebo v <a href="https://myaccount.google.com/">nastavení svého účtu Google</a>. Přihlášení je nepovinné a hra je bez něj plně hratelná.</p>
 <p><strong>Na iOS</strong> hra místo toho používá Game Center od Applu: žebříčky a úspěchy, v žebříčcích, do kterých se zapojíš, se zobrazí tvoje přezdívka z Game Center. Tvůj postup se zálohuje na iCloud (úložiště Applu pro data aplikací) pod tvým Apple ID. Z Game Center se můžeš odhlásit nebo skrýt svůj profil v <em>Nastavení → Game Center</em> a iCloud pro hru vypnout v <em>Nastavení → tvoje jméno → iCloud</em>.</p>
@@ -78,7 +95,7 @@ description: "Orbjar je hlavolam pro Android a iOS od Seedlamp Studio."
 <p>Hra není určena dětem mladším 13 let a vědomě od nich nesbíráme žádné údaje. Cílová skupina hry na Google Play je nastavena na 13 let a více a věkové hodnocení v App Storu vychází ze stejného záměru. V některých zemích (například v České republice, 15 let) je věk, od kterého můžeš souhlasit s personalizovanými reklamami, vyšší než 13 let; pokud jsi mladší, zvol prosím ve formuláři souhlasu nepersonalizované reklamy nebo požádej rodiče.</p>
 
 <h2>Právní základ a doba uchování (GDPR)</h2>
-<p>Pokud se používají personalizované reklamy, právním základem je tvůj souhlas, který můžeš kdykoli odvolat. Nepersonalizované reklamy, prevence podvodů, základní fungování aplikace a anonymní herní statistiky se opírají o oprávněný zájem na provozu a vyladění hry; můžeš proti tomu vznést námitku tím, že nám napíšeš. Údaje uložené u Googlu se uchovávají podle vlastních zásad Googlu. Nevedeme žádnou osobní databázi hráčů, takže většinu žádostí o tvoje údaje vyřešíme odkazem na výše popsaná nastavení; pokud nebudou stačit, napiš nám a pomůžeme ti.</p>
+<p>Pokud se používají personalizované reklamy, právním základem je tvůj souhlas, který můžeš kdykoli odvolat. Nepersonalizované reklamy, prevence podvodů, základní fungování aplikace a anonymní herní statistiky se opírají o oprávněný zájem na provozu a vyladění hry; můžeš proti tomu vznést námitku tím, že nám napíšeš. Online žebříček se opírá o náš oprávněný zájem provozovat férový žebříček, ve kterém se hráči můžou porovnávat; námitku můžeš kdykoli uplatnit tak, že se ve svém profilu v žebříčku skryješ nebo své údaje v žebříčku smažeš. Údaje v žebříčku uchováváme, dokud hraješ, a mažeme je po 2 letech bez spuštění hry, místa v Síni slávy po 12 týdnech a nahlášení 90 dní od jejich podání. Údaje uložené u Googlu se uchovávají podle vlastních zásad Googlu. S čímkoli, co výše popsaná nastavení nepokrývají, nám napiš a pomůžeme ti.</p>
 
 {% include privacy-common.html game="Orbjar" %}
 </main>

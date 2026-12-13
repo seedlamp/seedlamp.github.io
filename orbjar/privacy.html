@@ -1,6 +1,6 @@
 ---
 email: orbjar@seedlamp.com
-updated: "2026-10-30"
+updated: "2026-12-20"
 title: "Orbjar privacy policy · Seedlamp Studio"
 description: "Orbjar is a puzzle game for Android and iOS by Seedlamp Studio."
 ---
@@ -32,7 +32,8 @@ description: "Orbjar is a puzzle game for Android and iOS by Seedlamp Studio."
 
 <h2>The short version</h2>
 <ul>
-  <li>The game has no user accounts and no servers of its own. Your progress is stored on your device.</li>
+  <li>The game has no user accounts. Your progress is stored on your device.</li>
+  <li>The online ranking keeps your ranking name, picture, country and best scores on our server, so other players can see them. You can hide yourself or delete it all in your ranking profile.</li>
   <li>Advertising is served by Google AdMob, which collects data to show and measure ads.</li>
   <li>Purchases are processed entirely by Google Play or the App Store. No payment details ever reach us.</li>
   <li>If you sign in to Google Play Games (Android) or Game Center (iOS), your progress can be backed up to your Google account or iCloud.</li>
@@ -63,6 +64,22 @@ description: "Orbjar is a puzzle game for Android and iOS by Seedlamp Studio."
 <h2>Sharing results</h2>
 <p>When you tap Share, the game creates a picture of your result on your device and hands it to the share menu of your phone. Where it goes next is your choice; nothing is sent to us.</p>
 
+<h2>Online ranking</h2>
+<p>When you play with an internet connection, the game sends your results to our ranking server so you can compare them with other players. The server keeps:</p>
+<ul>
+  <li>a random player ID and a secret key that the game creates on your device (we store the key only as a one-way hash);</li>
+  <li>your ranking name (a made-up name, or one you choose), your picture choice and its colour;</li>
+  <li>your country, taken from your phone's region setting (not from your location);</li>
+  <li>your best scores per list (Endless, Daily, Journey stars) with the time they were made, and the game version and platform that made them;</li>
+  <li>your trophies and your places in the Hall of Fame (the top 10 of each of the last 12 weeks);</li>
+  <li>when your player was created and last used, and when you last changed your name;</li>
+  <li>reports: if you report a player's name, we keep who reported whom and the name.</li>
+</ul>
+<p><strong>Play Games and Game Center.</strong> If you are signed in to Google Play Games (Android) or Game Center (iOS), the game can link your ranking player to that account, so you keep your place on a new phone. We then store your Play Games or Game Center player ID. Your Play Games name is shown only if you choose it as your ranking name and save it.</p>
+<p><strong>Who sees what.</strong> Other players see your ranking name, picture, country flag, scores, places and trophies. In your ranking profile (✏️ on your row) you can switch off “Other players see you”: then only you see your row. Nobody else sees your player ID, key or linked account. The ranking rules are on the <a href="fair-play.html">Fair play</a> page.</p>
+<p><strong>Where it is kept.</strong> The ranking runs on Cloudflare (server and database) and Upstash (the lists). Both are companies in the USA that process the data only for us, under data processing agreements; the lists are stored in Frankfurt, Germany. Transfers to the USA are covered by the EU-U.S. Data Privacy Framework and the EU standard contractual clauses. Cloudflare also sees your IP address when the game connects; we use it only to limit too many requests and do not store it.</p>
+<p><strong>Deleting your data.</strong> In your ranking profile, tap Delete my ranking data. Your name, picture, scores, trophies, Hall of Fame places, reports and the link to Play Games or Game Center are deleted for good, at once, and your device stops sending results. You can join the ranking again later as a new player. You can also ask us by e-mail with your ranking name. If you do not start the game with an internet connection for 2 years, your ranking data is deleted automatically. Your game progress on the device is not affected.</p>
+
 <h2>Google Play Games Services (optional)</h2>
 <p>If you sign in to Google Play Games, the game uses it for leaderboards and to back up your progress to your Google account (Saved Games). Your Play Games profile name may appear in leaderboards you take part in. You can sign out, hide your profile or delete Play Games data for this game in the Play Games app or at <a href="https://myaccount.google.com/">your Google account settings</a>. Sign-in is optional and the game is fully playable without it.</p>
 <p><strong>On iOS</strong>, the game uses Apple Game Center instead: leaderboards and achievements, with your Game Center nickname shown in leaderboards you take part in. Your progress is backed up in iCloud (Apple's storage for app data) under your Apple ID. You can sign out of Game Center or hide your profile in iOS <em>Settings → Game Center</em>, and turn off iCloud for the game under <em>Settings → your name → iCloud</em>.</p>
@@ -77,7 +94,7 @@ description: "Orbjar is a puzzle game for Android and iOS by Seedlamp Studio."
 <p>The game is not directed at children under 13 and we do not knowingly collect data from them. Its Google Play target audience is set to 13 years and older, and its App Store age rating follows the same intent. In some countries (for example the Czech Republic, 15) the age at which you can consent to personalised ads yourself is higher than 13; if you are younger than that age, please choose non-personalised ads in the consent form or ask a parent.</p>
 
 <h2>Legal basis and retention (GDPR)</h2>
-<p>Where personalised advertising is used, the legal basis is your consent, which you can withdraw at any time. Non-personalised ads, fraud prevention, basic app functionality and the anonymous gameplay statistics rely on legitimate interest in operating and balancing the game; you can object by writing to us. Data held by Google is retained according to Google's own policies. We hold no personal database of players, so most requests about your data are answered by pointing you to the controls described above; if they are not enough, write to us and we will help.</p>
+<p>Where personalised advertising is used, the legal basis is your consent, which you can withdraw at any time. Non-personalised ads, fraud prevention, basic app functionality and the anonymous gameplay statistics rely on legitimate interest in operating and balancing the game; you can object by writing to us. The online ranking relies on our legitimate interest in running a fair ranking that players can compare themselves in; you can object at any time by hiding yourself or deleting your ranking data in your ranking profile. We keep ranking data while you play and delete it after 2 years without a game start, Hall of Fame places after 12 weeks and reports 90 days after they were made. Data held by Google is retained according to Google's own policies. For anything the controls above do not cover, write to us and we will help.</p>
 
 {% include privacy-common.html game="Orbjar" %}
 </main>
