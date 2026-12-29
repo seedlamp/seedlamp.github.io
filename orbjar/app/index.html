@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Get Orbjar · Seedlamp Studio</title>
 <meta name="robots" content="noindex">
-<!-- seedlamp.com/orbjar/app = the ONE link in QR codes / share pictures (2026-11-02): Android -> Google Play, iPhone/iPad ->
-     App Store once IOS is set (until then: 'coming soon' + Android link), anything else -> this page with the store buttons. -->
+<!-- seedlamp.com/orbjar/app = the ONE link in QR codes / share pictures (2026-11-02): Android -> Google Play, anything else -> this
+     page with the store button. -->
 <script>
   var PLAY = 'https://play.google.com/store/apps/details?id=com.orbjar.game';
   // utm_* in this page's URL (tagged / paid links, e.g. ?utm_source=tiktok&utm_medium=promote&utm_campaign=release) go on to
@@ -14,9 +14,7 @@
   var Q = new URLSearchParams(location.search), REF = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']
     .filter(function (k) { return Q.get(k); }).map(function (k) { return k + '=' + Q.get(k); }).join('&');
   if (REF) PLAY += '&referrer=' + encodeURIComponent(REF);
-  var IOS = '';   // at the iOS release: 'https://apps.apple.com/app/id6828424085'
   var ua = navigator.userAgent || '';
-  var isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   // visit counter (2026-11-24): this page leaves at once (ads, QR, share pictures, game invites), so count.js never ran here.
   // One GoatCounter hit first (no cookies, same counter as every page; keepalive = it still arrives after the redirect);
   // source = ?ref= / utm_source / the referring page, campaign from the query like count.js does.
@@ -26,7 +24,6 @@
       rnd: Math.random().toString(36).slice(2) }), { mode: 'no-cors', keepalive: true, credentials: 'omit' });
   } catch (e) {}
   if (/Android/i.test(ua)) location.replace(PLAY);
-  else if (isIOS && IOS) location.replace(IOS);
 </script>
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/brand.css">
@@ -36,8 +33,6 @@
   .get h1 { margin: 16px 0 6px; }
   .get p { margin: 0 auto 22px; max-width: 420px; }
   .get .stores { display: flex; flex-direction: column; align-items: center; gap: 12px; }
-  .get .ios-note { display: none; font-weight: 700; }
-  .is-ios .get .ios-note { display: block; }
 </style>
 </head>
 <body>
@@ -48,17 +43,13 @@
   <img class="icon" src="../icon.png" alt="Orbjar icon">
   <h1>Orbjar</h1>
   <p data-cs="Klidná puzzle hra: pouštěj, spojuj a nech Orblíky vyrůst až v Krále Orbů.">A calm drop-and-merge puzzle: grow the Orblings all the way to the Orb King.</p>
-  <p class="ios-note" data-cs="V App Store už brzy. Zatím na Google Play:">Coming soon to the App Store. On Google Play now:</p>
   <div class="stores">
     <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.orbjar.game" data-cs="Stáhnout z Google Play">Get it on Google Play</a>
-    <span class="pill" id="ios" data-cs="App Store: už brzy">App Store: coming soon</span>
+    <span class="pill" data-cs="Pro telefony a tablety s Androidem">For Android phones and tablets</span>
     <a id="more" href="https://seedlamp.com/orbjar/" data-cs="Více o hře">More about the game</a>
   </div>
 </main>
 <script>
-  if (isIOS) document.documentElement.className += ' is-ios';
-  if (IOS) { var nt = document.querySelector('.ios-note'); if (nt) nt.parentNode.removeChild(nt); }
-  if (IOS) { var s = document.getElementById('ios'), a = document.createElement('a'); a.className = 'btn'; a.href = IOS; a.textContent = 'Download on the App Store'; a.setAttribute('data-cs', 'Stáhnout z App Store'); s.parentNode.replaceChild(a, s); }
   document.getElementById('play').href = PLAY;   // the button too: with the referrer when the visit was tagged
   if (/^cs\b/i.test(navigator.language || '')) {
     document.documentElement.lang = 'cs';
